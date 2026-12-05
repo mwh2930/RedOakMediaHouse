@@ -4,6 +4,3 @@ exclude:
   - scripts
   - README.md
   - backups
-# The "site" exclude also matches "siteink" by prefix; publish the SiteInk app pages.
-include:
-  - siteink
